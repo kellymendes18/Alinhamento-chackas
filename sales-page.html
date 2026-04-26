@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jornada de Alinhamento de Chakras em 21 dias - Kelly Mendes</title>
+  <meta name="description" content="Transforme suas emoções em 21 dias. Reequilibre seus chakras com Reiki e orientações práticas. Comece sua jornada hoje!">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f5f1ed 0%, #ede9e4 100%);
+      color: #2d2d2d;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 60px 20px 40px;
+      background: linear-gradient(180deg, rgba(107, 79, 79, 0.95) 0%, rgba(139, 105, 105, 0.9) 100%);
+      color: white;
+      margin-bottom: 40px;
+      border-radius: 0 0 20px 20px;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 15px;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    .hero .subtitle {
+      font-size: 18px;
+      opacity: 0.95;
+      margin-bottom: 30px;
+      font-weight: 300;
+    }
+
+    .hero .highlight-text {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 15px 20px;
+      border-radius: 8px;
+      display: inline-block;
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+
+    /* CTA Button */
+    .btn {
+      display: inline-block;
+      padding: 16px 40px;
+      background: linear-gradient(135deg, #d4a574 0%, #c9945d 100%);
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: 700;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .btn-block {
+      display: block;
+      width: 100%;
+      max-width: 400px;
+      margin: 25px auto;
+      padding: 18px;
+      font-size: 18px;
+    }
+
+    .btn-secondary {
+      background: linear-gradient(135deg, #8b6969 0%, #6b4f4f 100%);
+    }
+
+    /* Section Styles */
+    .section {
+      margin: 50px 0;
+      padding: 40px;
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+    }
+
+    .section h2 {
+      font-size: 28px;
+      margin-bottom: 25px;
+      color: #6b4f4f;
+      text-align: center;
+    }
+
+    .section h3 {
+      font-size: 20px;
+      margin-top: 20px;
+      margin-bottom: 15px;
+      color: #8b6969;
+    }
+
+    /* List Styles */
+    .benefits-list {
+      list-style: none;
+      padding: 0;
+    }
+
+    .benefits-list li {
+      padding: 15px 0;
+      border-bottom: 1px solid #ede9e4;
+      padding-left: 40px;
+      position: relative;
+      font-size: 16px;
+    }
+
+    .benefits-list li:last-child {
+      border-bottom: none;
+    }
+
+    .benefits-list li:before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      color: #d4a574;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    /* Image Section */
+    .image-container {
+      text-align: center;
+      margin: 40px 0;
+    }
+
+    .image {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Highlight Box */
+    .highlight {
+      background: linear-gradient(135deg, #f9f6f3 0%, #ede9e4 100%);
+      padding: 30px;
+      border-left: 5px solid #d4a574;
+      border-radius: 8px;
+      margin: 30px 0;
+    }
+
+    .highlight h3 {
+      color: #6b4f4f;
+      margin-bottom: 15px;
+    }
+
+    /* Price Section */
+    .price-section {
+      text-align: center;
+      padding: 40px;
+      background: linear-gradient(135deg, #f9f6f3 0%, #ede9e4 100%);
+      border-radius: 12px;
+      margin: 40px 0;
+    }
+
+    .price-section h2 {
+      margin-bottom: 20px;
+    }
+
+    .price {
+      font-size: 48px;
+      font-weight: 700;
+      color: #6b4f4f;
+      margin: 20px 0;
+    }
+
+    .price-description {
+      color: #666;
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    /* Two Column Layout */
+    .two-columns {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 30px;
+      margin: 30px 0;
+    }
+
+    .column {
+      padding: 20px;
+    }
+
+    @media (max-width: 768px) {
+      .two-columns {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        font-size: 32px;
+      }
+
+      .section {
+        padding: 25px;
+      }
+    }
+
+    /* About Section */
+    .about {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+    }
+
+    .about-text {
+      flex: 1;
+    }
+
+    @media (max-width: 768px) {
+      .about {
+        flex-direction: column;
+      }
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #666;
+      font-size: 14px;
+    }
+
+    /* Testimonials */
+    .testimonial {
+      background: #f9f6f3;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 15px 0;
+      border-left: 4px solid #d4a574;
+    }
+
+    .testimonial-text {
+      font-style: italic;
+      margin-bottom: 10px;
+      color: #2d2d2d;
+    }
+
+    .testimonial-author {
+      font-weight: bold;
+      color: #6b4f4f;
+    }
+  </style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="container">
+    <h1>🌟 Jornada de Alinhamento de Chakras</h1>
+    <p class="subtitle">Transforme suas emoções em apenas 21 dias</p>
+    <div class="highlight-text">
+      ✨ Reequilibre seus chakras, recupere sua energia e volte a se sentir conectada com você mesma
+    </div>
+    <a class="btn" href="https://wa.me/5511954688624?text=Oi%2C%20vim%20pela%20p%C3%A1gina%20da%20Jornada%20de%20Alinhamento%20de%20Chakras%20e%20quero%20saber%20mais">
+      🚀 Quero Começar Minha Jornada
+    </a>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Who is this for -->
+  <div class="section">
+    <h2>💭 Essa Jornada é Para Você Que...</h2>
+    <ul class="benefits-list">
+      <li>Se sente constantemente cansada e sem energia</li>
+      <li>Está sobrecarregada com rotina, trabalho e família</li>
+      <li>Tem dificuldade de tomar decisões no dia a dia</li>
+      <li>Sente que está desconectada de si mesma</li>
+      <li>Vive no automático, sem sentir alegria ou propósito</li>
+      <li>Deseja equilibrar mente, corpo e espírito</li>
+    </ul>
+  </div>
+
+  <!-- What you'll feel -->
+  <div class="section">
+    <h2>✨ O Que Você Vai Sentir</h2>
+    <div class="two-columns">
+      <div class="column">
+        <h3>Transformação Emocional</h3>
+        <ul class="benefits-list">
+          <li>Mais leveza emocional</li>
+          <li>Clareza mental e foco</li>
+          <li>Paz interior duradoura</li>
+          <li>Autoconfiança renovada</li>
+        </ul>
+      </div>
+      <div class="column">
+        <h3>Transformação Energética</h3>
+        <ul class="benefits-list">
+          <li>Reconexão com sua intuição</li>
+          <li>Mais energia no dia a dia</li>
+          <li>Melhor qualidade de sono</li>
+          <li>Vitalidade e bem-estar</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- How it works -->
+  <div class="section">
+    <h2>🔮 Como Funciona</h2>
+    <p style="text-align: left; margin-bottom: 20px;">
+      Durante <strong>21 dias</strong>, você será guiada em uma jornada de harmonização dos seus <strong>7 chakras principais</strong> com:
+    </p>
+    <ul class="benefits-list">
+      <li><strong>Meditações guiadas</strong> com aplicações de Reiki energético</li>
+      <li><strong>Orientações práticas</strong> para integrar no seu dia a dia</li>
+      <li><strong>100% online</strong>, no seu ritmo e no seu horário</li>
+      <li><strong>Acessível para todos</strong>, iniciantes ou com experiência</li>
+      <li><strong>Suporte durante toda</strong> a sua transformação</li>
+    </ul>
+    <div class="highlight">
+      <h3>🎁 Bônus Especial</h3>
+      <p>Exercícios práticos diários para potencializar seus resultados + Meditação de integração final</p>
+    </div>
+  </div>
+
+  <!-- About Kelly -->
+  <div class="section">
+    <h2>👩‍💼 Sobre Kelly Mendes</h2>
+    <div class="about">
+      <div class="about-text">
+        <p>
+          Sou <strong>Reikiana Master</strong> e terapeuta de chakras, com mais de 7 anos de experiência ajudando mulheres a se reconectarem com sua energia e equilíbrio emocional.
+        </p>
+        <p style="margin-top: 15px;">
+          Já transformei a vida de centenas de mulheres que, como você, estavam cansadas e desconectadas. Agora é a sua vez de descobrir o poder da harmonização dos chakras.
+        </p>
+      </div>
+    </div>
+    <div class="image-container">
+      <img src="SUA-IMAGEM-AQUI.jpg" alt="Kelly Mendes - Reikiana Master" class="image">
+    </div>
+  </div>
+
+  <!-- Price Section -->
+  <div class="price-section">
+    <h2>💎 Seu Investimento em Transformação</h2>
+    <p class="price-description">Acesso completo a toda a jornada de 21 dias</p>
+    <div class="price">R$ 97,00</div>
+    <p style="color: #666; margin-bottom: 20px;">
+      Parcelado em até 3x sem juros ou à vista com desconto
+    </p>
+    <a class="btn btn-block" href="https://wa.me/5511954688624?text=Oi%2C%20quero%20come%C3%A7ar%20a%20Jornada%20de%20Alinhamento%20de%20Chakras">
+      ✨ Quero Iniciar Agora
+    </a>
+  </div>
+
+  <!-- FAQ Section -->
+  <div class="section">
+    <h2>❓ Perguntas Frequentes</h2>
+    
+    <h3>Por quanto tempo terei acesso?</h3>
+    <p>Você terá acesso vitalício a todo o conteúdo. Pode refazer a jornada sempre que quiser!</p>
+
+    <h3>Preciso ter experiência anterior?</h3>
+    <p>Não! A jornada é 100% acessível para iniciantes. Você será guiada passo a passo.</p>
+
+    <h3>Como funciona a entrega do conteúdo?</h3>
+    <p>Você receberá um link com acesso a uma plataforma segura onde pode acompanhar toda a jornada.</p>
+
+    <h3>Posso assistir no meu tempo?</h3>
+    <p>Sim! Toda a jornada é 100% online e você assiste no seu ritmo, nos horários que preferir.</p>
+
+    <h3>Não sinto energia. Vale a pena mesmo?</h3>
+    <p>Muitos começam assim! A sensibilidade energética desenvolve com a prática. Você verá resultados em bem-estar e clareza mesmo que não sinta "energia".</p>
+  </div>
+
+  <!-- Social Proof -->
+  <div class="section">
+    <h2>💬 O Que Minhas Alunas Dizem</h2>
+    <div class="testimonial">
+      <div class="testimonial-text">
+        "Eu não acreditava que 21 dias fariam diferença... Fiz a jornada e mudou tudo! Me sinto renovada e cheia de energia."
+      </div>
+      <div class="testimonial-author">— Maria Silva</div>
+    </div>
+    <div class="testimonial">
+      <div class="testimonial-text">
+        "Kelly é incrível! As meditações são transformadoras e as orientações práticas realmente funcionam no dia a dia."
+      </div>
+      <div class="testimonial-author">— Fernanda Costa</div>
+    </div>
+    <div class="testimonial">
+      <div class="testimonial-text">
+        "Finalmente me sinto conectada comigo mesma. A clareza mental que ganhei foi incrível!"
+      </div>
+      <div class="testimonial-author">— Amanda Santos</div>
+    </div>
+  </div>
+
+  <!-- Final CTA -->
+  <div class="section" style="text-align: center; background: linear-gradient(135deg, #6b4f4f 0%, #8b6969 100%); color: white;">
+    <h2 style="color: white;">🌟 Sua Transformação Começa Agora</h2>
+    <p style="color: rgba(255, 255, 255, 0.9); font-size: 18px; margin-bottom: 20px;">
+      Não deixe mais um dia passar sem cuidar da sua energia e bem-estar.
+    </p>
+    <a class="btn" href="https://wa.me/5511954688624?text=Oi%2C%20quero%20come%C3%A7ar%20a%20Jornada%20de%20Alinhamento%20de%20Chakras">
+      🚀 Iniciar Minha Transformação
+    </a>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Kelly Mendes - Reikiana Master | Todos os direitos reservados</p>
+  <p>Jornada de Alinhamento de Chakras em 21 dias</p>
+</footer>
+
+</body>
+</html>
