@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jornada de Alinhamento de Chakras</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f8f5f2;
+      color: #3e2f2f;
+      line-height: 1.6;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      padding: 20px;
+    }
+    h1, h2 {
+      text-align: center;
+    }
+    h1 {
+      font-size: 28px;
+    }
+    h2 {
+      margin-top: 40px;
+    }
+    p {
+      text-align: center;
+    }
+    .btn {
+      display: block;
+      width: 100%;
+      max-width: 300px;
+      margin: 20px auto;
+      padding: 15px;
+      background-color: #6b4f4f;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .section {
+      margin-top: 40px;
+    }
+    ul {
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    .image {
+      width: 100%;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+    .price {
+      font-size: 26px;
+      text-align: center;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+    .highlight {
+      background-color: #efe7e2;
+      padding: 15px;
+      border-radius: 10px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Jornada de Alinhamento de Chakras em 21 dias</h1>
+  <p>Reequilibre suas emoções, recupere sua energia e volte a se sentir conectada com você mesma</p>
+
+  <a class="btn" href="https://wa.me/5511954688624?text=Oi%2C%20vim%20pela%20p%C3%A1gina%20da%20Jornada%20de%20Alinhamento%20de%20Chakras%20e%20quero%20saber%20mais">Quero começar minha jornada</a>
+
+  <img src="SUA-IMAGEM-AQUI.jpg" alt="Kelly Mendes" class="image">
+
+  <div class="section">
+    <h2>Essa jornada é para você que:</h2>
+    <ul>
+      <li>Se sente constantemente cansada</li>
+      <li>Está sobrecarregada com rotina, trabalho e família</li>
+      <li>Tem dificuldade de tomar decisões</li>
+      <li>Sente que está desconectada de si mesma</li>
+      <li>Vive no automático</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>O que você vai sentir:</h2>
+    <ul>
+      <li>Mais leveza emocional</li>
+      <li>Clareza mental</li>
+      <li>Autoconfiança</li>
+      <li>Reconexão com sua intuição</li>
+      <li>Mais energia no dia a dia</li>
+    </ul>
+  </div>
+
+  <div class="section">
+    <h2>Como funciona</h2>
+    <p>Durante 21 dias, você será guiada em uma jornada de harmonização dos seus 7 chakras principais com aplicações de Reiki e orientações práticas para o seu dia a dia.</p>
+    <p>Tudo 100% online, no seu ritmo.</p>
+  </div>
+
+  <div class="section highlight">
+    <h2>Bônus</h2>
+    <p>Exercícios práticos diários para potencializar seus resultados</p>
+  </div>
+
+  <div class="section">
+    <h2>Sobre Kelly Mendes</h2>
+    <p>Reikiana Master e terapeuta de chakras, com mais de 7 anos de experiência ajudando mulheres a se reconectarem com sua energia e equilíbrio emocional.</p>
+  </div>
+
+  <div class="section">
+    <h2>Investimento</h2>
+    <div class="price">R$ 97,00</div>
+  </div>
+
+  <a class="btn" href="https://wa.me/5511954688624?text=Oi%2C%20quero%20come%C3%A7ar%20a%20Jornada%20de%20Alinhamento%20de%20Chakras">Quero iniciar agora</a>
+
+</div>
+
+</body>
+</html>
